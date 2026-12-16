@@ -1,0 +1,4376 @@
+{
+  "annotations": {
+    "00775ea6f6d2f1cfd63aa5389dbaee44e789736f6fe522f05fff2d9eaec24755": {
+      "codex": {
+        "cta_strength": 0,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "01169609812b259bbddacecbb442b99e7ac7487170f40cd9eea58fd567ba1f15": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "022620ced8afb64a7f571a3b707d6603a7e90c004a9ea6674d30b8da947e2ba9": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "02ef7c55aa77cc680249c775665cfa3eb9ed05457c66c1db2f7a24c1637f45de": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "030cc4db168cd9863594debcddb1fee1b2d507db43caa8c8b10815fe5fe902a7": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 2,
+        "visual_complexity": 0
+      }
+    },
+    "05a2b06c89ffad6fd7bed2a463cfa226782b7a789a10a22e6591f527f5570287": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "077190fd1ebfb63dfc31c0a8d5d5735506e1a21ada3f507c536bb937c96cf8d6": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": 0,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "07a4d8f2b95a0e67eda188b00b542bfd70dc1ef3ea8be018b0507f8332a34b2b": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "07b8dd01b94147030ba87fc98c70f276a234cc39682ce5072c616c9906d73b5f": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "08ec6f0ec78776dd58fb302223070be82ab41c056bbaba2b35c539fbbeb96660": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "0b91287dc7cfae87d5d57619c532f513f6df4cb7ac96f30a9cf827806acf0bd0": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "0bb84170f0ac37c6e48f4e82e075e095e4f96cc32fe8b18140d631f5fdd8a2d1": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "0c495e57c5c892a2001ae1c2da8f2da4a3c69b4542cf12e54aa620b8b982486d": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "0e8193abbb050a0a22e09048b1b958c347929b4533f1cc950bc7ad41f1e9fc94": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "102437284a64598b16da626b27a951bffe8fedcb1dceddaa3b594c154f546d5c": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "10d4b169529e0eb3e37b30157be58eb963dede8ca345503cce3c92e145de5079": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "1432aecc6f8d5255db3e7970feb38605a788fb87dd25bc4cce688c9da17f3c22": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": 0,
+        "visual_complexity": -1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "15270beba9b7dbb5a8b0a64ebab64a68eb04c94cbba4ff309e61992e590bf548": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "15ef44d5058faea3be1bc567fdcd0ec9201d1a41a4a07e3737286933d8d2f375": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "161840db5339a8f29821111f666c17718fe7048ea6687cd39ef2200d8074a7db": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 2,
+        "visual_complexity": 0
+      }
+    },
+    "167e80af1f5e851aede33de620de03c61e820b1dc62a9d42e7be31f8b93482c4": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": -1,
+        "message_clarity": -1,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": -1,
+        "visual_complexity": -1
+      }
+    },
+    "16a880dba84a1a899937b7eae1055816e0e80a48f49245875b1e627e26fca681": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "16de3f29da7adb282c9b92bff83c43d499a6ee56f3de11ba7400251db1e18e2a": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "1ae17dec8c04dda520a6e1f7bcee9916cd9f80f2d2960621d16f0979a0bdff7d": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "1af0b396fca7561249e5f16852d2e2bac8bfa2ec46bcdbc5fb11e8b99bbabe1b": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "1c10d4057d24f19a5c76b75311d738513b2c95532eec875c754c5711244364f8": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "1d52647e836b30e8b3cfb8f2e75330ffc35eca1bbb570e4cf58c8bafbbfc1ace": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "1db2c375796758c4389baed93dc5a77ea8ed4f25e13de3a94a677ddf9c2f4a6d": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "1e1bba1488eb91471dce6f7e878173768e7a6111817e7e8620979c2f36e3420b": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "20f83266c734d536ce478a0cc6ace2701f6b97a4a2362ca7f2987dd1ddb9df73": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "2256980033c082417c09883b8677d845c85795e1e46c0a08e57c34ef37e72d9b": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "272f24efac14dfbe54816fef92fee093c83bb0fd463c94041db610843957b4b7": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "2ab0455d5c4895e7753eb4845b31c21833c26ff3a92c237bd0e1094705a10380": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "2adae0bd5ee6dc1c872f1b047fc7a4e07406cd017901cf1323dd7cb868cabee1": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "2b187d5e5f5e2165f5b8ab1ff0b5bfacb97776df9e8bb8070402335eee359a86": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 2
+      }
+    },
+    "2d46d7212b612a407fe147e684bf214e3b236a9367aab9c003390609d9b7e754": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "2dd13a7f63a1b590fe92d7f9255dd804daf59629119849f5a02c5e99b286d9d8": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "2fac0e7c2b207ccb785cedc4749d8f79a884f7a76d931c8f63d5f96350003f88": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "3003198c9c00f34e37c4ca1de69cdaa35fbf8282f9e1459c9b86baaae25624bf": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": 0,
+        "visual_complexity": -1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "30292a1dae1f1af6683e065d78f05d366916b28b707a401b242fdfc0fb21688e": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "3107f9a0b9cbe3716a1aeefb6d83f0609d3b098b408a675b015595d7c597a5a4": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "35ada878608df51314cde65bc79dd9682d17d629d60089e6a257bf7a72285df0": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "365d9932eb8bdf3f1f482e1300f8fa7830d1dd8e997dda6a105c5a80dd74c8bb": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "367ac981c18ad9ec0ee03eaafda0623a9dd5ceaa8dea984511c199d7fd0d9e6d": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 0,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "382dee735b1b45cdd72ff9f16f04d711a6a45b11326c2ea662864dc50aaaab5b": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "3b144eb3a8b98651bef24ae30ec148a9110723a54c2e84eec84d38f5fbba2baa": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "3c3c44d583c6761deed36f9b0dde18238b8c1dcc08cbc9cc61eb68451ced18f1": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 0,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "3ecdb8f5e2e232c484ce12127108d8c79c09e02bf2226a75cea4ee25cc56d7a6": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "4137e6dafa2ffcc96400ad2f3885885268e1763b7bc552b45eb5412a14dab68e": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 0,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "461c0b1ad0de5d02f4bb42cf4ba42ce32ca4cb24c916bdff49eac3ad615ed086": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": 0,
+        "visual_complexity": -1
+      },
+      "gemini": {
+        "cta_strength": 0,
+        "hook": 0,
+        "message_clarity": 0,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "4798b99557171c78ac8bfdd119e32b806ec4028d6422007e966e80ad2027413f": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "498916994ce9cd619859fe43c89cf3fa2c6608d5f1b27b25a2c004d74bb1a689": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "4a6ea7e13f17bc72bbf56d57eff2943f7ba70f90b04fd2683bf8cb60aff425a9": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": 0,
+        "visual_complexity": -1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "4aba61c2c02032a24ac0511d624439ccf23a1e1ab1e9f6ae8c7957e5e00b1182": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "4b9311087c209efbc3c7747c1750d6f4effa16b71c5b34904deb5821f168cab5": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "4d053468a1b9bb91c0cc0b6431ad05749394b558667c84d0be4fe7db38931eba": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "4e55a03742564730cd95cab8f244d2e20e190161a3c53265d5463204697857d8": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "501c7f97cbb612a73d5af6a1caa06e6330d46c08d020b79ef30a9425b3b51d0e": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "51ed879eb2b23bc80767d5f63f5a20c1e4e83f756a949ceda6e3603c4c1bc7ae": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "5241614d8679c5be8a751cb1ce2c622013c8f349c287915afca0d9d1cec29230": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "5425add5a92b6778448e2820c535619dfb0fd7ce95662fd600d7d91ea7757af0": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "54531c0e6e6245ba10e3238e3424b11dc74293ee17fc252f298b547cf762b8a9": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "5581f663df54a3087b59762d2f1b93bae0323c30e664b9608d36073d4e3f804d": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "5622fa2ba654b47a4189a1c414ea9dffbfba6ee7160f224bf71ded581873a139": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "57b8fade8ce400a1aa70f6c0fbb8421bed24ccf88ed83332a155759a595f843c": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "585cdfe739ed587c6258a8cd7ea80968ca0fe3fd5657d714a2431d1e95eebce5": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "5926f9f5db15b7367901df30956ca8b0561796c4e4e46f85fefb6a3b6a177bbe": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "5a10ba351d3766fbd25bd77e581dda53b2f6633128751c60adbc282757aa0995": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "5a14b0e7bfde948c7f9eebe847997b80fbe743690eecad350a2ed83c645a737c": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "5a830962db9b6cc2234ab222882766c33e1da2f81d414d33338bde53b04eeeeb": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 2,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "5d6e8ec4733fdff8b4ee57e7ec1e4142605cbffddcbd27588f2375212c215180": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "5ddb8bb64194fdd051490735a7949db4624b0221a69bb4f82215f5c69f70a067": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 0,
+        "message_clarity": 0,
+        "pacing": 1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "5f17556cd96878f4765a259f0ed59bb2f825257f884ef6818900374bfa57a13a": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "60a327ff075368fe061ee8e7db490f54b7766d7c824310b8b0a39d7783d86567": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "60dbc221281fa55e8e0aaa8a3387ba8f027c6f4fdfe78e87af3cc9b8fbe9f2b1": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "613c6d35f289ae2758abab9aa43c8e5d83b50379ff053ed07d7b7b41e93e8455": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "62cc4d0b254eb114c0d0f1f978ae7d6ad4153eeb363f9ea6c4ea35c3e6c9d84a": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "640f4a6c7765803f0daf818257c96f368bdb03608bce9f185c38fc883d4ac935": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "66e03402382cf62ee21602327050d76047c06e05647f485fe51c6a97e59d6afd": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "6871ba42d59b174be0a2201e26785ba521a37ab4bf1fd655a28a851a8321b16c": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "68801204aafef8afc091eec2173aedf9f040a7455f8c2b5fbb55c0081feb8d6c": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "6881c3b0c516051b3ab834def7d201fee3a2321202b89f0385e777cf083aee07": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 2,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "68d6513ca5447812e9a755e861a87f1f53b0490712f3aab78c33ea41e01203b5": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "6a2aa2f2bfc69b86561124e6ac906572ea9da912f9ed9e2e818c094ae2776953": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "6a4d8472ea48fe64f5569e2610dd1ac9a81d9149a56c7f7b73bf15f5d8e93646": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 0,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "6b2ad60980db613d1b9159c564ee8a2d0001079d7172201b2a8504cc9260c79f": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "6dbbf547eb84fc34d9b196e689bd5700682e4cac73c3a35c574edb1f80e662fc": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "70102302c38e3dc46b6b524fac3b72b1790c9a39da5e7db34560d18ca0dc1c82": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 0
+      }
+    },
+    "701abb8c2ed334eef8eb5bbaa0e2ceccfd1915a3dc9cf4b3c7cd242f6f74623e": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "74c07bbf804b34791216146d673dbb97844cfcbd1225341301dd0207f4298098": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": 0,
+        "visual_complexity": -1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "75407facce0d46d2adebab3ee6a0dbc165501bcee6e8d31f77db0557fc1bfbcd": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "758217d436332a66ea754af52b393dedfe9ce81032f2f56fae87d886450f03ad": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "761f6968bc8f6f3d1b51324fc73eeafa0e1fe8051702ebc07911cecf37eb7c62": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "79e85f3c837c511e7979dc964c06b4e9d6efb587767e0ed483f12aa9a04fe1c3": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "7aa627ba62c0b3d31cdbe3402d0e4281d673e3f4ec481f1066f431e7fac09cad": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "7b17865a7858411b90c91b683b1a106ee05dd4e6c7bc985a45fe70601d912351": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "7b933602620731f87fdc2c4ac34087b4f3c4a5219611ad2453bb2eb4fd0da11b": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "7c9df9193d05923a299c6df2e734575be4d1193e576f8796e212c52365ec5e4a": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "7ceb2235f7a02124b7cfad7cd62f8ff431c40e32b1fe92ce2e83d0dd17a31912": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "81b466105924c1ba88c1e10d5c531cb95366b405ee2bc1df7462347ddf821e8a": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "84497c707da57119c9833755406be9c5a8dd283afe03cb886b7c51e007107842": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "87af2e56f71bbbcf0e844a294c0d691573354d4be8f3fa213ed38c0d7090e941": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "8898b13c80d176f3f037a9dbb5f81390cc010f060e283b6036d583a5f5167c95": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 0
+      }
+    },
+    "8a571ebe3792f990258bf857a7387464644db3750cc614aa675c4f19657f7907": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "8c39b89087fdf814ee53c8b9ed5d49c29a8e34a18e6d74323ded45f13ec189e1": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "8d053fb5b5bb866dc26e3a3634e5f694bd98c7408baa2ca7745fa6abc55a9c4e": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "8da1ebaedd894020f8e68f8dbdd5761524ae6dcaf7a10cba5658c76b4aad7ccc": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "91286ce51d02544bdc05e08eac326516e224d24ab6439f71b9249d7b3de02026": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "92cd03c5e8b356c2633b8a95a7c5f544046a1c0b2537fc94bee7bc44cb3072a4": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "93215faedccf614a2cf2b8639a54b5d9e27e5a3f5799d572c929bef45bfeae75": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 0,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "93c68ed9cee024a1e5d06a0016b2ee63bb0fe0b26653494c9f5feaccf7aa9d3e": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "947bfa6d2e8bd1e8ad2c174cd4b92ce9693b36c6694834e46a7f17c2c4264f17": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "97bafde052ab10f17baba9f569033e5ff7adaadfc46202dd0da481cff16655f4": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "995196f0f6c161a68a530e6816db79470d0aa499e19bd71a590d0c2433f0b95f": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "99711b170567a8471b90e668986f669e20236c93567876c6835130aa0099fbf7": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "99e6daa5bf4d8a350c3109753dfd09966257d7c1bf309cba64839fc620799a26": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "9af3d4ddab343376836c1ad8a28e64a7abe10999ae381d8b8cf42228ca7fdfeb": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "9cd26140b7e801676f4af29b68afc2106a7936da8f49437f885d57c63d9752fe": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "9cdbab692e032e1c98d3d2a33e5d1ddd3d78754c54be6282d6afe2901f2b04ec": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "9ee8fa91bfcfad3c671061e56d835a4a68e07e33149a4da0cf24b602caee8865": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "9ef516737ad9f656ccde6058c28cfd3eca3029ec7b152da0155721846dbd49d4": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "9f252e186688a6454009f1f3c406c3085187b1a0454b0f1414c4f70a39d4291d": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 2,
+        "visual_complexity": 0
+      }
+    },
+    "9f91b40b077607ce847c27091625ebfe8dd53fc6514dd4d6b3d3ef8572a0976d": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": 0,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "a0c6bf1caec1b5ec2005e085123bc9eaaa65ce7bbb05293c23eacd4e61fc01c2": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": 0,
+        "visual_complexity": -1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 0,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "a0ec515384806708ed3ccc4141bb6a4fe9882486d64becb0ca1f5bac3669b3a6": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "a25fd3007b365275fbbcb6d9c110a090dff745176196a29657880fa9a9a2f7e4": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "a3f0f4eab7365aed4094136b372b11bba2479206bf65d426302a3df3c371971a": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "a48f6b5662c3e9d59a2476f379ea03ab36350b9f36eb014bf4e8c9e94dec6397": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "a4de44bed3c49074f29c8dc075026d945ef92804f0ac47331ca155cf2408e9d3": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "a55c249f169d9e097321d9d58fcf264a769e2c2aaba18d6e9ccda6894f4f0bb9": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "a70f0aaeca39d6e790518a7e7689883dae6f7129b8cbae4b51ddf35c1c543411": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "a802c62f5ef20d0bce7a494bf8552f0ae0b8a0d5aecfcbbc81c507151640eed8": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "a90edc2ebee9e9dafe28255b8ca7c3d47ac4a2fbdf2c38b64be648b0f9a94293": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "ab238159cfa64662bb6a4283ee514509eca247ce654e2e4ca72b072292addad0": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "abc46cb0c77a88f2e8237dd4a9eafc10572025c63fc38e38209e106515ba63f5": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "ac5f8acd89f36dce755550d690a3c58c2fd91427e65217ce1d0db9afdcca14f4": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "acc059b4f22abf34fc4b5d29ab3b9e13e9ce262a72c49c52a1629e1f87a94733": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "ad3811e41142b56f9786fa814443ed032997241d2f2c098759c8eb7f1ea8d30b": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "ae48b436e71a22610b59f8742a13e273f1f317d6e4ea81451c785680fe315548": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "b048a15a591ce0a5cadc79eca6b6043419c9c4879211e691b408dd76b85f636f": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 0,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "b09d1d28ebac370d6a0b9634dc1addc2ca99e7147a45349510494865603b5295": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "b605826a18aae39c4b160333ac0d251b1f09a11e1c20fc0abf251d6bbb6f1fd0": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "b6f4844edad21d20392a8a464af29b9af78d6b5912b3dd6aa65b2a6abd8c5fd2": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "b826a1784a122dbc4e01e5b348b88a87c9045da21553aea111fe27295972f8e0": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "b945b0f24c12e2bf12ffb95faa150ef55784a64bdb43f93ff2786134455848e0": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 0
+      }
+    },
+    "bbea82ffa5b50b9a6a27fb386a985ac7c5d424e86fbee1fcddebdcdc62ba63b1": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "bd964e521a3530606ee23781be7c66ea27914d491b4f42d6a0d2152c36ffb940": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "bf455330eb7c795f5075c627346d51c6e28ed4c0d21c12edbcac51d1c687f28a": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "c172f87992c45ee7dc588974f5bf7bbe99305d4ee4f4778d3c61d3e26c29c8f2": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "c38b5c1d2b39043d9bccb75449f3121f86b372e17f9ca78bf561d2fd92512223": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "c49fe6b3183d61f1efda6fef1a4a7ce1fb98182e3cbc7f06ed430809d6fdc078": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "c59dd0ecdfef644ddc828f8d651e6b42bbc077968ce44c26507b03c784ee02f3": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "c71e6f51d862feb40531b309d523c0a7721bb70dfabf6c9e7f85f961e38d2598": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "c9f11d23810f4029ffccaf00befc5b125c309a947de8d2a51d6602bee39fb683": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "ca1105f8134bcec938e2d957f974d2cea2b6cc2bbc9241db5328f1ddb160ec85": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "caa4fd29e5ea4d451327c6ce81464f01cc8ba305c5d44e3923d23fbe41027ade": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "cab1cba7a990c603a573822bbde27064a3ae1c7ce19dd91a956d7659bcba101f": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "ce0e3289138c53a7a00fec71bde12c78e69fad0d98704e433984412e4602a54b": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "ce1aa18729d8fba72ab7c4673983b81f60631fae6e038e2f68c588d4ca73a906": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "ce34c51e904fd605fbb7adb11aaa6814c819d7a1897cd8099115cb95682df735": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "cf3977b02b48eff265cfe3b8efbad320f9ab74ffdc9b7ad8ceb4c37777de1b27": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "cf4596ce378724c438f57092c132f2f1c00f39c67125c18f18b985dbe571fbfd": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "d0daa1be729d243e377085782323d56373a152e42815bd4da8eae0283b1330fa": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "d480471d02e8da963318e70e45f708a1986a76236a033f04976838932134ca05": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "d4850a08572de3f5af4890155752592e6399f983296a457ffb4190eae3fac31a": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "d50aead094ff9b44db2f75be7992476288972039a0b83dd94b31f8998632379e": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "d5e2a6dbf81810441c24d7e8fdc225c0204bcc8a4d7088f90a3ef448a4699d21": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "d5e687a43106c9237aa6352ecbb85c190c53a32da988d57c72d0181e965b3461": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "db5c14fffec268a30ca2315c26b04b6b22190934877c25131f90f6f57b0e7011": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "dc008df437a406193a06ab89b5b6530849ace9c4366bfb4a6420392239e52ac0": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "dce43abcb4fc530c6c76a7b19484356ef2efeac0bc5f4025fe968c4c4f4d97f0": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "de75c62274fcc923d838cb8980f25704de9a805fed412a6f248594268e2371f3": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 2
+      }
+    },
+    "dec1ffa86a3d0e47250c75f6de1c77b7decfe7ffba8d1ba5e7bf9f623daae159": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "e2c083f87ffcfa79fb0fdca0adfca2f6894f546d3f9eb33b861ae18d1730f882": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "e3205e3cb328e9dcfc12acb7aebd24483a95f2476bf158da7b61f198b77a28d0": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": 0,
+        "visual_complexity": -1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "e47c523f787a69783143d6f2ceed04daece1b6bda13419fd96581ecf1656e54a": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "e62a34179719baf822c23a85ecbd337b2f1010fc6204700a48d0645c9b099141": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "e87a0ed6a1b371b6e5b23124238216043884aa5849d5dd510dd7783023261366": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "e9648bef7302deedb8809c77a568328241d75b35b9294381b3c5707546a4b4de": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 2,
+        "visual_complexity": 1
+      }
+    },
+    "e9ea6cbd2ff12ea9d872191d18841655852cbcc14233007791a85b7f301493ed": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "ea41b8a6a65046ea0ba0d16bef1875e1abd3e3ae5f913f8e814330d1fab202e2": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "ec9a155dc17c7dae8482882673105345d56d8ceb5e7cc84fada4916ce2aa83e1": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "eeb1defac46c8cbc1b5aacffe9ee242ecd23e45fcba66d950cf3deca7cd7c030": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "f03583fe5a5529ddffc19e952bdbfbb1205a7503f238f333959d1dfb1b7efe41": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "f03775488f202d08735541cae687f9a1fc44374caf65cc8c6fada78aa10a4ce8": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "f05ebccefa01c7dda30ad2cc42d799b8b2752e8ce04cf4340aac0cb4bfe6559f": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 2,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "f1493860aa48b50564b37802de5d8b0b831d38ddf492563c8aa181d6ab599b49": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 0,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 2,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "f24ef9acb596dd156830246e183781a1e743263699cc9bc1a18a26eaee50a141": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "f2a2b48d7d1196a1fa9c85ff5796642be60d9098a1709402439190b4373243ad": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "f2e110b9287fbc75ef5bbb796aec0d755db11d543322c7e601f9622113637d1d": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "f4c7a0436824a34f5d917145a2e77f4e1ad9cd3439b2e35f1ba5350f527239b4": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "f543867f971a1a60bd9f7cfe2aae136f8db656356bed89170d15c0048f64478a": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 1,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      }
+    },
+    "f608d9fadddf7a8109cd383bdbd0a1413497023f7258e7481c28bb1998671d51": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 1,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "f612c18816c6667a308682510c68694a2185a1893fe435cb81eb9e67be5d5ad6": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 0
+      }
+    },
+    "f9df1c6d495ba2dcc5833241054084bae188d790cfbe5d009b446f6d871aa60a": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "fc6ccb941adeb969196bb37d7633e8191c9efbc65d37a9b7953c16fa24af3e9d": {
+      "codex": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 0
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    },
+    "fd5b22f2c5c1439e7be496a9bcd9f585ba4ee84f2becc9dacd6b3de8f8f1b10b": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 2,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 2
+      },
+      "gemini": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 1,
+        "visual_complexity": 1
+      }
+    },
+    "fda9763134293779ad579c8a23747ed5500c684aec16b018e37fcd264ca19ba0": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": 0,
+        "visual_complexity": -1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 0,
+        "message_clarity": 1,
+        "pacing": -1,
+        "product_visibility": 0,
+        "promotion": 0,
+        "visual_complexity": 0
+      }
+    },
+    "ff7981733d767f2ad53e28c001d647908434e5660b974dd6dad1433175dadace": {
+      "codex": {
+        "cta_strength": 0,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": -1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": -1,
+        "hook": -1,
+        "message_clarity": -1,
+        "pacing": -1,
+        "product_visibility": -1,
+        "promotion": -1,
+        "visual_complexity": -1
+      }
+    },
+    "ffbf2ed116cd40a421bc74ead2cff4150965c39cc9b04a6d85ae5d3bff0c69da": {
+      "codex": {
+        "cta_strength": 2,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 2,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      },
+      "gemini": {
+        "cta_strength": 1,
+        "hook": 1,
+        "message_clarity": 2,
+        "pacing": 1,
+        "product_visibility": 2,
+        "promotion": 0,
+        "visual_complexity": 1
+      }
+    }
+  },
+  "usage": {
+    "codex": {
+      "calls": 25,
+      "input_tokens": 467204,
+      "models": [
+        "account default (unreported)"
+      ],
+      "output_tokens": 8003,
+      "reasoning_tokens": 0
+    },
+    "gemini": {
+      "calls": 25,
+      "input_tokens": 258244,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ],
+      "output_tokens": 14300,
+      "reasoning_tokens": 0
+    }
+  },
+  "visuals": {
+    "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953": {
+      "change": 0,
+      "edges": 0.04029285325241198,
+      "seconds": 0
+    },
+    "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23": {
+      "change": 0.13594803155635793,
+      "edges": 0.04176773718745828,
+      "seconds": 10.005
+    },
+    "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5": {
+      "change": 0.22694623161762015,
+      "edges": 0.04851271527127989,
+      "seconds": 53.939
+    },
+    "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6": {
+      "change": 0.4115293734681534,
+      "edges": 0.020494702510632647,
+      "seconds": 49.634
+    },
+    "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983": {
+      "change": 0,
+      "edges": 0.03940485916588838,
+      "seconds": 0
+    },
+    "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824": {
+      "change": 0.04439989276960672,
+      "edges": 0.04625876971158236,
+      "seconds": 10.005
+    },
+    "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367": {
+      "change": 0.24827607996324685,
+      "edges": 0.02874439127502389,
+      "seconds": 26.368
+    },
+    "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299": {
+      "change": 0.268446882659273,
+      "edges": 0.0573131451654587,
+      "seconds": 15.017
+    },
+    "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16": {
+      "change": 0.07274739583332733,
+      "edges": 0.04854489249402502,
+      "seconds": 15.019
+    },
+    "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86": {
+      "change": 0,
+      "edges": 0.0322454676314971,
+      "seconds": 0
+    },
+    "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317": {
+      "change": 0.12734298406862155,
+      "edges": 0.049339678000817656,
+      "seconds": 30.016
+    },
+    "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84": {
+      "change": 0,
+      "edges": 0.04442839635854327,
+      "seconds": 0
+    },
+    "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d": {
+      "change": 0.07560719209558667,
+      "edges": 0.034679265224603004,
+      "seconds": 6.016
+    },
+    "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6": {
+      "change": 0.2652405024509401,
+      "edges": 0.04158804725593007,
+      "seconds": 43.072
+    },
+    "4d4ffa953653f0c338b81774ad1360b25f5186e9999007dd8874d0af227369c2": {
+      "change": 0.25494791666664274,
+      "edges": 0.04998233089531075,
+      "seconds": 34.633
+    },
+    "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378": {
+      "change": 0.23161247702204163,
+      "edges": 0.009021861059238263,
+      "seconds": 25.92
+    },
+    "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891": {
+      "change": 0,
+      "edges": 0.04022866090880752,
+      "seconds": 0
+    },
+    "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807": {
+      "change": 0,
+      "edges": 0.018166919545595475,
+      "seconds": 0
+    },
+    "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da": {
+      "change": 0.18549517463234533,
+      "edges": 0.04293162866997529,
+      "seconds": 15.019
+    },
+    "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929": {
+      "change": 0,
+      "edges": 0.03085074307500765,
+      "seconds": 0
+    },
+    "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b": {
+      "change": 0,
+      "edges": 0.022823295985060908,
+      "seconds": 0
+    },
+    "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0": {
+      "change": 0.024880706188724927,
+      "edges": 0.0222713390911894,
+      "seconds": 11.968
+    },
+    "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae": {
+      "change": 0,
+      "edges": 0.03861947556800392,
+      "seconds": 0
+    },
+    "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc": {
+      "change": 0,
+      "edges": 0.04371936274509692,
+      "seconds": 0
+    },
+    "675195c2cee0da7203f326f271a0c349f4ca1180d344e294f5f83c8ba9a2c58b": {
+      "change": 0.02835171568627402,
+      "edges": 0.01917000596534682,
+      "seconds": 15.019
+    },
+    "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b": {
+      "change": 0,
+      "edges": 0.05955639200124272,
+      "seconds": 0
+    },
+    "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24": {
+      "change": 0,
+      "edges": 0.04277787503890334,
+      "seconds": 0
+    },
+    "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3": {
+      "change": 0,
+      "edges": 0.03205775365701807,
+      "seconds": 0
+    },
+    "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990": {
+      "change": 0.1696026731004725,
+      "edges": 0.04141135620913957,
+      "seconds": 15.019
+    },
+    "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690": {
+      "change": 0.0929145603553894,
+      "edges": 0.04073766080505626,
+      "seconds": 6.016
+    },
+    "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009": {
+      "change": 0,
+      "edges": 0.046551120448179,
+      "seconds": 0
+    },
+    "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a": {
+      "change": 0.06949908088235177,
+      "edges": 0.04624142481065687,
+      "seconds": 10.005
+    },
+    "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2": {
+      "change": 0,
+      "edges": 0.01739223467164657,
+      "seconds": 0
+    },
+    "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f": {
+      "change": 0,
+      "edges": 0.03734584111422275,
+      "seconds": 0
+    },
+    "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108": {
+      "change": 0.15543830422792473,
+      "edges": 0.046613772823933294,
+      "seconds": 13.141
+    },
+    "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d": {
+      "change": 0.29206590839455054,
+      "edges": 0.0424766086990267,
+      "seconds": 15.019
+    },
+    "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268": {
+      "change": 0,
+      "edges": 0.053908438375349026,
+      "seconds": 0
+    },
+    "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1": {
+      "change": 0,
+      "edges": 0.03578917678182313,
+      "seconds": 0
+    },
+    "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415": {
+      "change": 0,
+      "edges": 0.044741577186429876,
+      "seconds": 0
+    },
+    "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578": {
+      "change": 0,
+      "edges": 0.03924875505757781,
+      "seconds": 0
+    },
+    "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec": {
+      "change": 0,
+      "edges": 0.05774976657329596,
+      "seconds": 0
+    },
+    "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df": {
+      "change": 0.3018656173406787,
+      "edges": 0.031218957490398498,
+      "seconds": 46.315
+    },
+    "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5": {
+      "change": 0,
+      "edges": 0.04573996265172702,
+      "seconds": 0
+    },
+    "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376": {
+      "change": 0,
+      "edges": 0.053340919701212054,
+      "seconds": 0
+    },
+    "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3": {
+      "change": 0,
+      "edges": 0.018251050420168256,
+      "seconds": 0
+    },
+    "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971": {
+      "change": 0.27241134344362467,
+      "edges": 0.028508370940963448,
+      "seconds": 27.862
+    },
+    "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53": {
+      "change": 0,
+      "edges": 0.03310282446311721,
+      "seconds": 0
+    },
+    "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d": {
+      "change": 0,
+      "edges": 0.03357989028944885,
+      "seconds": 0
+    },
+    "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669": {
+      "change": 0.3028856464460749,
+      "edges": 0.03681058071376274,
+      "seconds": 15.019
+    },
+    "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef": {
+      "change": 0,
+      "edges": 0.04932695300342201,
+      "seconds": 0
+    },
+    "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac": {
+      "change": 0,
+      "edges": 0.04048591658885691,
+      "seconds": 0
+    },
+    "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce": {
+      "change": 0.24698395373770898,
+      "edges": 0.03984391210186982,
+      "seconds": 15.019
+    },
+    "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643": {
+      "change": 0,
+      "edges": 0.028547113289760537,
+      "seconds": 0
+    },
+    "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f": {
+      "change": 0.20768746170341287,
+      "edges": 0.06104383883181365,
+      "seconds": 6.057
+    },
+    "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55": {
+      "change": 0,
+      "edges": 0.03931100217864854,
+      "seconds": 0
+    },
+    "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea": {
+      "change": 0,
+      "edges": 0.03353515017117988,
+      "seconds": 0
+    },
+    "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46": {
+      "change": 0,
+      "edges": 0.02609953703703647,
+      "seconds": 0
+    },
+    "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db": {
+      "change": 0,
+      "edges": 0.04618736383442132,
+      "seconds": 0
+    },
+    "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291": {
+      "change": 0,
+      "edges": 0.024481598194832966,
+      "seconds": 0
+    },
+    "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f": {
+      "change": 0.06914694393381876,
+      "edges": 0.04860892273575127,
+      "seconds": 6.059
+    },
+    "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f": {
+      "change": 0,
+      "edges": 0.051650035014003746,
+      "seconds": 0
+    },
+    "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0": {
+      "change": 0.0839523973651958,
+      "edges": 0.0132937318445892,
+      "seconds": 12.005
+    },
+    "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3": {
+      "change": 0.1628149892769458,
+      "edges": 0.04626817162048757,
+      "seconds": 15.019
+    },
+    "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221": {
+      "change": 0,
+      "edges": 0.04108650404606272,
+      "seconds": 0
+    },
+    "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52": {
+      "change": 0,
+      "edges": 0.02895950046685247,
+      "seconds": 0
+    },
+    "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6": {
+      "change": 0,
+      "edges": 0.060237706193587356,
+      "seconds": 0
+    },
+    "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705": {
+      "change": 0,
+      "edges": 0.02954793028322425,
+      "seconds": 0
+    },
+    "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22": {
+      "change": 0,
+      "edges": 0.037264628073451024,
+      "seconds": 0
+    },
+    "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d": {
+      "change": 0,
+      "edges": 0.033381963896668636,
+      "seconds": 0
+    },
+    "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b": {
+      "change": 0,
+      "edges": 0.0305390211640212,
+      "seconds": 0
+    }
+  }
+}
